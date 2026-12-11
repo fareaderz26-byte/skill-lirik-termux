@@ -1,0 +1,2 @@
+# skill-lirik-termux
+kerja
